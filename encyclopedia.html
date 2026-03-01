@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encyclopedia | HAPPY BIRD</title>
+    <meta name="description" content="野鳥の森美術館『HAPPY BIRD』の野鳥図鑑。見分けるポイントから生態まで詳しく解説します。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&family=Cormorant+Garamond:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="page-encyclopedia">
+    <header class="main-header">
+        <div class="header-inner">
+            <h1 class="site-title">
+                <a href="index.html">HAPPY BIRD</a>
+            </h1>
+            <nav class="global-nav">
+                <ul>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <!-- <li><a href="encyclopedia.html" class="active">Encyclopedia</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li> -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <div class="page-hero">
+            <h2 class="page-title">Encyclopedia<span class="ja">野鳥図鑑</span></h2>
+
+            <!-- 図鑑専用の検索・絞り込み -->
+            <div class="encyclopedia-search">
+                <input type="text" placeholder="鳥の名前で探す（例：スズメ）" class="search-input">
+                <select class="search-select">
+                    <option value="">すべての分類（目・科）</option>
+                    <option value="suzume">スズメ目</option>
+                    <option value="kamo">カモ目</option>
+                    <option value="taka">タカ目</option>
+                </select>
+                <button type="submit" class="search-btn">検索</button>
+            </div>
+        </div>
+
+        <section class="section-container">
+            <div class="encyclopedia-list">
+
+                <!-- 図鑑アイテム -->
+                <article class="encyclopedia-card">
+                    <div class="card-img placeholder-square"></div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="tag">スズメ目ヒタキ科</span>
+                            <span class="tag seasonal">留鳥・漂鳥</span>
+                        </div>
+                        <h3 class="card-title">ルリビタキ</h3>
+                        <div class="card-data">
+                            <p><strong>大きさ：</strong>約14cm</p>
+                            <p><strong>環境：</strong>森林、低木林</p>
+                        </div>
+                        <p class="card-excerpt">
+                            オスの成鳥は上面が美しい青色に染まり、「青い鳥」として非常に人気が高い。メスや若いオスはオリーブ褐色をしている。
+                        </p>
+                        <a href="encyclopedia-detail.html" class="btn-secondary">詳細を見る</a>
+                    </div>
+                </article>
+
+                <article class="encyclopedia-card">
+                    <div class="card-img placeholder-square"></div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="tag">ブッポウソウ目カワセミ科</span>
+                            <span class="tag seasonal">留鳥</span>
+                        </div>
+                        <h3 class="card-title">カワセミ</h3>
+                        <div class="card-data">
+                            <p><strong>大きさ：</strong>約17cm</p>
+                            <p><strong>環境：</strong>河川、池、湖沼</p>
+                        </div>
+                        <p class="card-excerpt">
+                            「清流の宝石」と称されるコバルトブルーの背中とオレンジ色のお腹を持つ水辺の鳥。直線的に水面付近を飛ぶ。
+                        </p>
+                        <a href="encyclopedia-detail.html" class="btn-secondary">詳細を見る</a>
+                    </div>
+                </article>
+
+                <article class="encyclopedia-card">
+                    <div class="card-img placeholder-square"></div>
+                    <div class="card-content">
+                        <div class="card-meta">
+                            <span class="tag">タカ目タカ科</span>
+                            <span class="tag seasonal">留鳥・冬鳥</span>
+                        </div>
+                        <h3 class="card-title">オオタカ</h3>
+                        <div class="card-data">
+                            <p><strong>大きさ：</strong>約50〜56cm</p>
+                            <p><strong>環境：</strong>森林、農耕地、都市部</p>
+                        </div>
+                        <p class="card-excerpt">
+                            日本を代表する猛禽類の一つ。獲物を狙う鋭い眼光と力強い飛翔姿が特徴で、近年は都市部の公園に定着する個体も増えている。
+                        </p>
+                        <a href="encyclopedia-detail.html" class="btn-secondary">詳細を見る</a>
+                    </div>
+                </article>
+
+            </div>
+
+            <div class="pagination">
+                <span class="page-current">1</span>
+                <a href="#" class="page-link">2</a>
+                <a href="#" class="page-link">3</a>
+                <a href="#" class="page-link">次へ</a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <h2 class="footer-logo">HAPPY BIRD</h2>
+            <p>&copy; 2026 HAPPY BIRD. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+
+</html>

@@ -1,0 +1,922 @@
+/* 
+    HAPPY BIRD
+    Style Concept: 證悶°縺上※髱吶°縺ｪ鄒手｡馴､ｨ縺ｮ繧医≧
+*/
+
+/* --- Variables --- */
+:root {
+    /* Colors (Warm & Museum Feel) */
+    --color-bg-light: #FDFBF7;
+    /* 繧上★縺九↓鮟�袖縺後°縺｣縺滓ｸｩ縺九＞逋ｽ邏呵牡 */
+    --color-bg-dark: #2A2522;
+    /* 證悶°縺ｿ縺ｮ縺ゅｋ繝繝ｼ繧ｯ繝悶Λ繧ｦ繝ｳ/繧ｰ繝ｬ繝ｼ */
+    --color-text-main: #4A403A;
+    /* 逵溘▲鮟偵〒縺ｯ縺ｪ縺�∝｢ｨ濶ｲ縺ｮ繧医≧縺ｪ豺ｱ縺�幻濶ｲ */
+    --color-text-light: #8A7E75;
+    --color-accent: #C28E5C;
+    /* 證悶°縺ｿ縺ｮ縺ゅｋ繝悶Ο繝ｳ繧ｺ繝ｻ繝�Λ繧ｳ繝�ち邉ｻ */
+    --color-bg-section: #F4EFEB;
+    --color-border: #E6DFD6;
+
+    /* Typography */
+    /* 譏取悃菴薙ｒ菴ｿ逕ｨ縺励�撕縺九〒荳雁刀縺ｪ髮ｰ蝗ｲ豌励ｒ貍泌� */
+    --font-serif-ja: 'Shippori Mincho', serif;
+    --font-serif-en: 'Cormorant Garamond', serif;
+}
+
+/* --- Base --- */
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    font-family: var(--font-serif-ja);
+    color: var(--color-text-main);
+    background-color: var(--color-bg-light);
+    line-height: 1.8;
+    letter-spacing: 0.05em;
+    -webkit-font-smoothing: antialiased;
+}
+
+a {
+    color: var(--color-text-main);
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+a:hover {
+    color: var(--color-accent);
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* --- Layout --- */
+.section-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 5%;
+}
+
+.portal-section {
+    padding: 60px 0 100px;
+}
+
+/* --- Header --- */
+.main-header {
+    background-color: var(--color-bg-light);
+    border-bottom: 1px solid var(--color-border);
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    max-width: 1400px;
+    margin: 0 auto;
+}
+
+.site-title a {
+    font-family: var(--font-serif-en);
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: var(--color-text-main);
+    letter-spacing: 0.1em;
+}
+
+.global-nav ul {
+    display: flex;
+    gap: 30px;
+}
+
+.global-nav a {
+    font-family: var(--font-serif-en);
+    font-size: 1.1rem;
+    letter-spacing: 0.1em;
+}
+
+/* --- Hero Section (Half Height) --- */
+.hero-half {
+    position: relative;
+    height: 50vh;
+    /* 逕ｻ髱｢蜊雁�縺ｮ鬮倥＆ */
+    min-height: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+.hero-bg {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+}
+
+.hero-bg img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.hero-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(74, 64, 58, 0.4);
+    /* 證励￥縺励※繝�く繧ｹ繝医ｒ逶ｮ遶九◆縺帙ｋ */
+}
+
+.hero-content {
+    text-align: center;
+    color: #fff;
+    z-index: 1;
+}
+
+.hero-copy {
+    font-size: 2.5rem;
+    font-weight: 400;
+    line-height: 1.6;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.3);
+    margin: 0;
+}
+
+/* --- Search Area --- */
+.search-area {
+    background-color: var(--color-bg-section);
+    padding: 40px 5%;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.search-box {
+    max-width: 700px;
+    margin: 0 auto;
+    background: #fff;
+    padding: 8px;
+    border-radius: 5px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.search-box form {
+    display: flex;
+}
+
+.search-input {
+    flex: 1;
+    border: none;
+    background: transparent;
+    padding: 15px 20px;
+    font-family: var(--font-serif-ja);
+    font-size: 1rem;
+    color: var(--color-text-main);
+    outline: none;
+}
+
+.search-btn {
+    background-color: var(--color-text-main);
+    color: #fff;
+    border: none;
+    padding: 0 40px;
+    border-radius: 3px;
+    font-family: var(--font-serif-ja);
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.search-btn:hover {
+    background-color: var(--color-accent);
+}
+
+/* --- Portal Grid & Columns --- */
+.portal-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 40px;
+}
+
+.column-title {
+    font-family: var(--font-serif-en);
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin-bottom: 30px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--color-border);
+    display: flex;
+    flex-direction: column;
+}
+
+.column-title .ja {
+    font-family: var(--font-serif-ja);
+    font-size: 0.8rem;
+    color: var(--color-text-light);
+    letter-spacing: 0.1em;
+    margin-top: 5px;
+}
+
+/* Portal Items */
+.portal-list {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    margin-bottom: 30px;
+}
+
+.portal-item {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.portal-img-wrap {
+    width: 100%;
+    border-radius: 4px;
+    overflow: hidden;
+}
+
+.portal-img {
+    width: 100%;
+    transition: transform 0.5s ease;
+}
+
+.portal-item:hover .portal-img {
+    transform: scale(1.05);
+}
+
+.placeholder-vertical {
+    background-color: #DCD3C6;
+    height: 300px;
+}
+
+.placeholder-square {
+    background-color: #E6E0D8;
+    height: 200px;
+}
+
+.portal-item-title {
+    font-size: 1.1rem;
+    font-weight: 400;
+    margin: 5px 0 0 0;
+}
+
+.portal-excerpt {
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    margin: 5px 0 0 0;
+    line-height: 1.5;
+}
+
+.tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    padding: 2px 10px;
+    background-color: var(--color-bg-section);
+    border: 1px solid var(--color-border);
+    border-radius: 20px;
+    margin-bottom: 5px;
+}
+
+.blog-date {
+    display: block;
+    font-family: var(--font-serif-en);
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    margin-bottom: 5px;
+}
+
+.blog-style {
+    padding-bottom: 20px;
+    border-bottom: 1px dotted var(--color-border);
+}
+
+.read-more {
+    display: inline-block;
+    font-size: 0.9rem;
+    color: var(--color-accent);
+    border-bottom: 1px solid var(--color-accent);
+    padding-bottom: 2px;
+}
+
+/* --- Footer --- */
+.main-footer {
+    background-color: var(--color-bg-dark);
+    color: #fff;
+    padding: 60px 0;
+    text-align: center;
+}
+
+.footer-logo {
+    font-family: var(--font-serif-en);
+    font-weight: 400;
+    letter-spacing: 0.1em;
+    margin-top: 0;
+}
+
+/* --- Responsive --- */
+@media (max-width: 992px) {
+    .portal-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .portal-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .header-inner {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .hero-half {
+        height: 40vh;
+        min-height: 300px;
+    }
+
+    .hero-copy {
+        font-size: 2rem;
+    }
+}
+
+/* --- Sub Pages Base --- */
+.page-main {
+    padding-top: 150px;
+}
+
+.page-hero {
+    text-align: center;
+    margin-bottom: 60px;
+    padding: 0 5%;
+}
+
+.page-title {
+    font-family: var(--font-serif-en);
+    font-size: 3rem;
+    font-weight: 400;
+    margin: 0 0 10px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.page-title .ja {
+    font-family: var(--font-serif-ja);
+    font-size: 1rem;
+    color: var(--color-text-light);
+    letter-spacing: 0.2em;
+    margin-top: 10px;
+}
+
+.page-desc {
+    color: var(--color-text-light);
+    margin-bottom: 30px;
+}
+
+/* Category Filter */
+.category-filter {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.category-filter a {
+    display: inline-block;
+    padding: 8px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 30px;
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    transition: all 0.3s;
+}
+
+.category-filter a:hover,
+.category-filter a.active {
+    border-color: var(--color-text-main);
+    color: var(--color-text-main);
+    background-color: var(--color-bg-section);
+}
+
+/* Pagination */
+.pagination {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 60px;
+}
+
+.pagination a,
+.pagination span {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border: 1px solid var(--color-border);
+    border-radius: 5px;
+    font-family: var(--font-serif-en);
+}
+
+.page-current {
+    background-color: var(--color-text-main);
+    color: #fff;
+    border-color: var(--color-text-main);
+}
+
+.pagination a:hover {
+    background-color: var(--color-bg-section);
+    border-color: var(--color-text-main);
+}
+
+/* --- Gallery Page --- */
+.gallery-grid {
+    margin-bottom: 50px;
+}
+
+.gallery-card {
+    position: relative;
+    overflow: hidden;
+    cursor: pointer;
+}
+
+.gallery-info {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    padding: 20px;
+    background: linear-gradient(to top, rgba(42, 37, 34, 0.8), transparent);
+    color: #fff;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.4s ease;
+    box-sizing: border-box;
+}
+
+.gallery-card:hover .gallery-info {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.gallery-title {
+    margin: 0;
+    font-size: 1.2rem;
+    font-weight: 400;
+}
+
+.gallery-tag {
+    font-size: 0.8rem;
+    opacity: 0.8;
+}
+
+/* --- Encyclopedia Page --- */
+.encyclopedia-search {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    max-width: 800px;
+    margin: 40px auto 0;
+}
+
+.encyclopedia-search input,
+.encyclopedia-search select {
+    padding: 12px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 4px;
+    font-family: var(--font-serif-ja);
+    color: var(--color-text-main);
+    background-color: #fff;
+}
+
+.encyclopedia-search input {
+    flex: 1;
+}
+
+.encyclopedia-list {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.encyclopedia-card {
+    display: flex;
+    background: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.03);
+    border: 1px solid var(--color-border);
+}
+
+.encyclopedia-card .card-img {
+    width: 300px;
+    flex-shrink: 0;
+}
+
+.card-content {
+    padding: 30px;
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.card-meta {
+    margin-bottom: 10px;
+}
+
+.tag.seasonal {
+    background-color: var(--color-accent);
+    color: #fff;
+    border-color: var(--color-accent);
+}
+
+.card-title {
+    font-size: 1.8rem;
+    font-weight: 400;
+    margin: 0 0 15px 0;
+}
+
+.card-data {
+    display: flex;
+    gap: 20px;
+    background: var(--color-bg-light);
+    padding: 15px;
+    border-radius: 4px;
+    margin-bottom: 20px;
+}
+
+.card-data p {
+    margin: 0;
+    font-size: 0.95rem;
+}
+
+.card-excerpt {
+    margin: 0 0 20px 0;
+    color: var(--color-text-light);
+}
+
+.btn-secondary {
+    display: inline-block;
+    padding: 8px 30px;
+    border: 1px dashed var(--color-text-light);
+    color: var(--color-text-main);
+    border-radius: 30px;
+    align-self: flex-start;
+    transition: all 0.3s;
+}
+
+.btn-secondary:hover {
+    border-color: var(--color-accent);
+    color: var(--color-accent);
+    border-style: solid;
+}
+
+/* --- Blog Page --- */
+.blog-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 40px;
+}
+
+.blog-post-card {
+    background: #fff;
+    border: 1px solid var(--color-border);
+    border-radius: 8px;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    transition: box-shadow 0.3s;
+}
+
+.blog-post-card:hover {
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.05);
+}
+
+.post-img {
+    width: 100%;
+    height: 250px;
+}
+
+.post-content {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+}
+
+.post-meta {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.post-title {
+    font-size: 1.4rem;
+    font-weight: 400;
+    margin: 0 0 15px 0;
+    line-height: 1.4;
+}
+
+.post-excerpt {
+    color: var(--color-text-light);
+    margin: 0 0 20px 0;
+    line-height: 1.6;
+    font-size: 0.95rem;
+}
+
+.mt-auto {
+    margin-top: auto;
+}
+
+.mt-50 {
+    margin-top: 50px;
+}
+
+/* --- Responsive for Sub Pages --- */
+@media (max-width: 768px) {
+    .encyclopedia-search {
+        flex-direction: column;
+    }
+
+    .encyclopedia-card {
+        flex-direction: column;
+    }
+
+    .encyclopedia-card .card-img {
+        width: 100%;
+        height: 200px;
+    }
+
+    .blog-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* --- Gallery Carousel (Horizontal Scroll) --- */
+.gallery-carousel-section {
+    width: 100%;
+    margin-bottom: 80px;
+    overflow: hidden;
+}
+
+.carousel-container {
+    width: 100%;
+    overflow-x: auto;
+    overflow-y: hidden;
+    scroll-snap-type: x mandatory;
+    -webkit-overflow-scrolling: touch;
+    /* スクロールバーを少し目立たなくする */
+    scrollbar-width: thin;
+    scrollbar-color: var(--color-text-light) var(--color-bg-light);
+}
+
+.carousel-container::-webkit-scrollbar {
+    height: 8px;
+}
+
+.carousel-container::-webkit-scrollbar-track {
+    background: var(--color-bg-light);
+}
+
+.carousel-container::-webkit-scrollbar-thumb {
+    background: var(--color-border);
+    border-radius: 4px;
+}
+
+.carousel-container::-webkit-scrollbar-thumb:hover {
+    background: var(--color-text-light);
+}
+
+.carousel-track {
+    display: flex;
+    /* 両脇が見切れるように余白を設定 */
+    padding: 0 15vw;
+    gap: 4vw;
+    align-items: center;
+    min-height: 70vh;
+}
+
+.carousel-item {
+    flex: 0 0 70vw;
+    /* 画面幅の70%を占める（中央のメイン写真） */
+    scroll-snap-align: center;
+    transition: transform 0.5s ease, opacity 0.5s ease;
+}
+
+.gallery-card {
+    position: relative;
+    width: 100%;
+    height: 60vh;
+    min-height: 400px;
+    border-radius: 4px;
+    overflow: hidden;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+}
+
+.gallery-card .img-box {
+    width: 100%;
+    height: 100%;
+    background-size: cover;
+    background-position: center;
+    background-color: var(--color-bg-dark);
+}
+
+/* CSSのみで両脇のアイテムを少し暗く・小さく見せる簡易的な工夫（※厳密にはJS連動が必要ですが、横スクロールの手軽なスナップで表現） */
+.carousel-item {
+    opacity: 0.9;
+}
+
+.carousel-item:hover {
+    opacity: 1;
+}
+
+.carousel-instruction {
+    text-align: center;
+    color: var(--color-text-light);
+    font-size: 0.9rem;
+    margin-top: 30px;
+    letter-spacing: 0.1em;
+}
+
+/* ギャラリーカルーセルのスマホ対応 */
+@media (max-width: 768px) {
+    .carousel-track {
+        padding: 0 10vw;
+        gap: 5vw;
+    }
+
+    .carousel-item {
+        flex: 0 0 80vw;
+    }
+
+    .gallery-card {
+        height: 50vh;
+    }
+}
+
+/* --- Custom Swiper Gallery (birdcall.info style) --- */
+.swiper-gallery-section {
+    width: 100%;
+    min-height: 500px;
+    margin-bottom: 80px;
+    display: flex;
+    flex-direction: column;
+    /* サムネイルを下に追加するため縦並びに変更 */
+    align-items: center;
+    background-color: var(--color-bg-light);
+}
+
+/* メインスライダー */
+.mySwiper2 {
+    width: 100%;
+    padding-top: 50px;
+    padding-bottom: 20px;
+}
+
+.mySwiper2 .swiper-slide {
+    text-align: center;
+    font-size: 18px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: auto !important;
+    /* スライドの幅を画像の幅に自動的に合わせる（重要） */
+
+    /* 左右の画像はさらに小さく薄く見せる */
+    opacity: 0.3;
+    transform: scale(0.6);
+    /* 0.8から0.6に変更して小さく */
+    transition: all 0.5s ease;
+}
+
+/* 中央のアクティブな画像はより大きく、ハッキリと */
+.mySwiper2 .swiper-slide-active {
+    opacity: 1;
+    transform: scale(1.15);
+    /* 1.0から1.15に変更して大きく */
+    z-index: 10;
+    /* 重なりを一番上に */
+}
+
+.mySwiper2 .slide-img-box {
+    position: relative;
+    width: auto;
+    height: 55vh;
+    /* サムネイルの分だけ高さを調整 */
+    max-height: 650px;
+    overflow: hidden;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    display: flex;
+    /* これで中の画像を中央配置・高さに合わせられる */
+}
+
+.mySwiper2 .slide-img-box img {
+    height: 100%;
+    /* 高さをベースにする */
+    width: auto;
+    /* 幅は元画像の比率に合わせて自動計算（縦長なら細く、横長なら広く） */
+    object-fit: contain;
+    /* はみ出さずに画像の全体を表示する */
+    display: block;
+}
+
+/* キャプション（中央の画像のみ表示） */
+.mySwiper2 .slide-caption {
+    margin-top: 25px;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all 0.5s ease;
+}
+
+.mySwiper2 .swiper-slide-active .slide-caption {
+    opacity: 1;
+    transform: translateY(0);
+    transition-delay: 0.3s;
+}
+
+.slide-title {
+    font-family: var(--font-serif-ja);
+    font-size: 1.2rem;
+    color: var(--color-text-main);
+    margin: 0;
+    font-weight: 400;
+}
+
+.slide-meta {
+    font-family: var(--font-serif-en);
+    font-size: 0.9rem;
+    color: var(--color-text-light);
+    letter-spacing: 0.05em;
+    margin-top: 5px;
+}
+
+/* スライダーの矢印ボタンのカスタマイズ */
+.swiper-button-next,
+.swiper-button-prev {
+    color: var(--color-text-main) !important;
+    opacity: 0.5;
+    transition: opacity 0.3s;
+}
+
+.swiper-button-next:hover,
+.swiper-button-prev:hover {
+    opacity: 1;
+}
+
+/* サムネイル用スライダー (Thumbs) */
+.mySwiper {
+    width: 100%;
+    max-width: 800px;
+    /* サムネイル全体の幅 */
+    box-sizing: border-box;
+    padding: 10px 5%;
+    margin-top: 20px;
+}
+
+.mySwiper .swiper-slide {
+    height: 70px;
+    /* サムネイルの高さ */
+    opacity: 0.4;
+    cursor: pointer;
+    border-radius: 4px;
+    overflow: hidden;
+    transition: opacity 0.3s;
+}
+
+.mySwiper .swiper-slide-thumb-active {
+    opacity: 1;
+    /* 選択中のサムネイルは明るく */
+    border: 2px solid var(--color-accent);
+}
+
+.mySwiper .swiper-slide img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+/* スマホ対応 */
+@media (max-width: 768px) {
+    .mySwiper2 .slide-img-box {
+        height: 45vh;
+    }
+
+    .mySwiper .swiper-slide {
+        height: 50px;
+    }
+}

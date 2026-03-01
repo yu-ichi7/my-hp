@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HAPPY BIRD | 野鳥ギャラリー・図鑑・ブログ</title>
+    <meta name="description" content="色鮮やかな野鳥たちの姿を、暖かくて静かな美術館のような空間でお楽しみいただけるポータルサイトです。">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&family=Cormorant+Garamond:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <header class="main-header">
+        <div class="header-inner">
+            <h1 class="site-title">
+                <a href="/">HAPPY BIRD</a>
+            </h1>
+            <nav class="global-nav">
+                <ul>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <!-- <li><a href="#encyclopedia">Encyclopedia</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#about">About</a></li> -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- ファーストビュー: ヒーローエリア（ハーフハイト） -->
+        <section class="hero-half" id="hero">
+            <div class="hero-bg">
+                <img src="placeholder.png" alt="美しい野鳥の写真" id="hero-img">
+                <div class="hero-overlay"></div>
+            </div>
+            <div class="hero-content">
+                <p class="hero-copy">静寂の森で、<br>命の輝きに出会う。</p>
+            </div>
+        </section>
+
+        <!-- 情報ポータルエリア（3カラム） -->
+        <section class="portal-section">
+            <div class="section-container">
+                <div class="portal-grid" style="display: flex; justify-content: center;">
+
+                    <!-- カラム1: 最新のギャラリー -->
+                    <div class="portal-column" style="width: 100%; max-width: 380px;">
+                        <h2 class="column-title">New Gallery<span class="ja">新着ギャラリー</span></h2>
+                        <div class="portal-list">
+                            <article class="portal-item">
+                                <div class="portal-img-wrap">
+                                    <div class="portal-img placeholder-vertical"></div>
+                                </div>
+                                <h3 class="portal-item-title">雪解けのシマエナガ</h3>
+                            </article>
+                            <article class="portal-item">
+                                <div class="portal-img-wrap">
+                                    <div class="portal-img placeholder-square"></div>
+                                </div>
+                                <h3 class="portal-item-title">カワセミの飛翔</h3>
+                            </article>
+                        </div>
+                        <a href="#gallery" class="read-more">ギャラリーをもっと見る</a>
+                    </div>
+
+                    <!-- カラム2: 最新の図鑑追加（非表示化） 
+                    <div class="portal-column">
+                        <h2 class="column-title">Encyclopedia<span class="ja">図鑑ピックアップ</span></h2>
+                        <div class="portal-list">
+                            <article class="portal-item">
+                                <div class="portal-img-wrap">
+                                    <div class="portal-img placeholder-square"></div>
+                                </div>
+                                <div class="portal-item-info">
+                                    <span class="tag">スズメ目</span>
+                                    <h3 class="portal-item-title">ルリビタキ</h3>
+                                    <p class="portal-excerpt">青い宝石と呼ばれる美しい小鳥。</p>
+                                </div>
+                            </article>
+                            <article class="portal-item">
+                                <div class="portal-img-wrap">
+                                    <div class="portal-img placeholder-square"></div>
+                                </div>
+                                <div class="portal-item-info">
+                                    <span class="tag">タカ目</span>
+                                    <h3 class="portal-item-title">オオタカ</h3>
+                                    <p class="portal-excerpt">森の狩人とも称される猛禽類。</p>
+                                </div>
+                            </article>
+                        </div>
+                        <a href="#encyclopedia" class="read-more">図鑑をもっと見る</a>
+                    </div>
+                    -->
+
+                    <!-- カラム3: 最新のブログ記事（非表示化）
+                    <div class="portal-column">
+                        <h2 class="column-title">Blog / Note<span class="ja">最新のブログ記事</span></h2>
+                        <div class="portal-list">
+                            <article class="portal-item blog-style">
+                                <div class="portal-item-info">
+                                    <span class="blog-date">2026.02.27</span>
+                                    <span class="tag">探鳥地ガイド</span>
+                                    <h3 class="portal-item-title">冬の湖畔で出逢う、美しい水鳥たち</h3>
+                                </div>
+                            </article>
+                            <article class="portal-item blog-style">
+                                <div class="portal-item-info">
+                                    <span class="blog-date">2026.02.15</span>
+                                    <span class="tag">機材レビュー</span>
+                                    <h3 class="portal-item-title">野鳥撮影におすすめの軽量三脚</h3>
+                                </div>
+                            </article>
+                            <article class="portal-item blog-style">
+                                <div class="portal-item-info">
+                                    <span class="blog-date">2026.02.01</span>
+                                    <span class="tag">撮影記</span>
+                                    <h3 class="portal-item-title">朝霧の中の幻想的な風景</h3>
+                                </div>
+                            </article>
+                        </div>
+                        <a href="#blog" class="read-more">ブログをもっと見る</a>
+                    </div>
+                    -->
+
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <h2 class="footer-logo">HAPPY BIRD</h2>
+            <p>&copy; 2026 HAPPY BIRD. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>

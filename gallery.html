@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery | HAPPY BIRD</title>
+    <meta name="description" content="野鳥の森美術館『HAPPY BIRD』の写真ギャラリー。美しい野鳥たちの瞬間を切り取った作品をご覧ください。">
+    <!-- Swiper CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Shippori+Mincho&family=Cormorant+Garamond:wght@400;600&display=swap"
+        rel="stylesheet">
+</head>
+
+<body class="page-gallery">
+    <!-- 共通ヘッダー -->
+    <header class="main-header">
+        <div class="header-inner">
+            <h1 class="site-title">
+                <a href="index.html">HAPPY BIRD</a>
+            </h1>
+            <nav class="global-nav">
+                <ul>
+                    <li><a href="gallery.html" class="active">Gallery</a></li>
+                    <!-- <li><a href="encyclopedia.html">Encyclopedia</a></li>
+                    <li><a href="blog.html">Blog</a></li>
+                    <li><a href="about.html">About</a></li> -->
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main class="page-main">
+        <div class="page-hero">
+            <h2 class="page-title">Gallery<span class="ja">写真ギャラリー</span></h2>
+            <p class="page-desc">四季折々の森で出会った、美しい野鳥たちの瞬間。</p>
+
+            <!-- ギャラリー用 カテゴリフィルター -->
+            <ul class="category-filter">
+                <li><a href="#" class="active">すべて</a></li>
+                <li><a href="#">小鳥</a></li>
+                <li><a href="#">水鳥</a></li>
+                <li><a href="#">猛禽類</a></li>
+                <li><a href="#">その他</a></li>
+            </ul>
+        </div>
+
+        <section class="swiper-gallery-section">
+            <!-- Main Swiper -->
+            <div class="swiper mySwiper2">
+                <div class="swiper-wrapper">
+
+                    <!-- スライド1 -->
+                    <div class="swiper-slide">
+                        <div class="slide-img-box">
+                            <img src="placeholder.png" alt="森の妖精 シマエナガ">
+                        </div>
+                        <div class="slide-caption">
+                            <h3 class="slide-title">森の妖精</h3>
+                            <p class="slide-meta">シマエナガ / 冬の北海道</p>
+                        </div>
+                    </div>
+
+                    <!-- スライド2 -->
+                    <div class="swiper-slide">
+                        <div class="slide-img-box">
+                            <img src="placeholder.png" alt="水辺の狩人 カワセミ">
+                        </div>
+                        <div class="slide-caption">
+                            <h3 class="slide-title">水辺の狩人</h3>
+                            <p class="slide-meta">カワセミ / 都内の公園</p>
+                        </div>
+                    </div>
+
+                    <!-- スライド3 -->
+                    <div class="swiper-slide">
+                        <div class="slide-img-box">
+                            <img src="placeholder.png" alt="春の訪れ ウグイス">
+                        </div>
+                        <div class="slide-caption">
+                            <h3 class="slide-title">春の訪れ</h3>
+                            <p class="slide-meta">ウグイス / 梅林</p>
+                        </div>
+                    </div>
+
+                    <!-- スライド4 -->
+                    <div class="swiper-slide">
+                        <div class="slide-img-box">
+                            <img src="placeholder.png" alt="威風堂々 オオワシ">
+                        </div>
+                        <div class="slide-caption">
+                            <h3 class="slide-title">威風堂々</h3>
+                            <p class="slide-meta">オオワシ / 知床半島</p>
+                        </div>
+                    </div>
+
+                    <!-- スライド5 -->
+                    <div class="swiper-slide">
+                        <div class="slide-img-box">
+                            <img src="placeholder.png" alt="夕暮れのシルエット アオサギ">
+                        </div>
+                        <div class="slide-caption">
+                            <h3 class="slide-title">夕暮れのシルエット</h3>
+                            <p class="slide-meta">アオサギ / 夕暮れの河川敷</p>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- ナビゲーションボタン -->
+                <div class="swiper-button-next"></div>
+                <div class="swiper-button-prev"></div>
+            </div>
+
+            <!-- Thumbs Swiper (サムネイル) -->
+            <div class="swiper mySwiper">
+                <div class="swiper-wrapper">
+                    <div class="swiper-slide">
+                        <img src="placeholder.png" alt="サムネイル1">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="placeholder.png" alt="サムネイル2">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="placeholder.png" alt="サムネイル3">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="placeholder.png" alt="サムネイル4">
+                    </div>
+                    <div class="swiper-slide">
+                        <img src="placeholder.png" alt="サムネイル5">
+                    </div>
+                </div>
+            </div>
+
+        </section>
+    </main>
+
+    <!-- 共通フッター -->
+    <footer class="main-footer">
+        <div class="footer-inner">
+            <h2 class="footer-logo">HAPPY BIRD</h2>
+            <p>&copy; 2026 HAPPY BIRD. All rights reserved.</p>
+        </div>
+    </footer>
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <!-- Initialize Swiper -->
+    <script>
+        // サムネイル用スライダーの初期化
+        var swiper = new Swiper(".mySwiper", {
+            spaceBetween: 10,
+            slidesPerView: 4,
+            freeMode: true,
+            watchSlidesProgress: true,
+            breakpoints: {
+                768: {
+                    slidesPerView: 5,
+                },
+            },
+        });
+
+        // メインスライダーの初期化
+        var swiper2 = new Swiper(".mySwiper2", {
+            slidesPerView: "auto",
+            centeredSlides: true,
+            spaceBetween: 40,
+            keyboard: {
+                enabled: true, /* キーボードの矢印でも操作可能 */
+            },
+            navigation: {
+                nextEl: ".swiper-button-next",
+                prevEl: ".swiper-button-prev",
+            },
+            thumbs: {
+                swiper: swiper, /* サムネイルと連動させる重要な設定 */
+            },
+            breakpoints: {
+                768: {
+                    slidesPerView: 2, /* 画面が大きい時は両脇を大きく見せる */
+                    spaceBetween: 80,
+                },
+            },
+        });
+    </script>
+</body>
+
+</html>
